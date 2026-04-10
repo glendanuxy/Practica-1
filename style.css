@@ -1,0 +1,32 @@
+body {
+    background-color: #fbd3e9;
+    font-family: Arial;
+}
+
+h1 {
+    color: #d63384;
+    text-align: center;
+}
+
+h2 {
+    color: #6f42c1;
+}
+
+p {
+    color: black;
+}
+
+ul {
+    color: #333;
+}
+
+img {
+    width: 200px;
+}
+
+a {
+    color: white;
+    background-color: #ff69b4;
+    padding: 5px;
+    text-decoration: none;
+}
